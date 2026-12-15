@@ -55,3 +55,10 @@ cmake ..
 cmake --build .
 ./Debug/cbui.exe --test
 </pre>
+
+# coding in the age of AI
+
+There is a huge value in writing programs by hand.
+
+Eventually, a difference in speed and quantity can become a difference in kind.
+
